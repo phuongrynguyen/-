@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title></title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <style>
+    .menu-active { display: block !important; }
+    .fade-in { animation: fadeIn 0.4s ease-in-out; }
+    .fade-out { animation: fadeOut 0.4s ease-in-out; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(-10px);} to { opacity: 1; transform: translateY(0);} }
+    @keyframes fadeOut { from { opacity: 1; transform: translateY(0);} to { opacity: 0; transform: translateY(-10px);} }
+  </style>
+</head>
+<body class="bg-white text-gray-800">
+
+  <!-- Top bar -->
+  <div class="bg-black text-white text-sm px-4 py-1 flex justify-between">
+    <span>ngthaonhixinhgai@gmail.com</span>
+    <span>+84 326 *** 3651</span>
+  </div>
+
+  <!-- Navbar -->
+  <header class="shadow-md">
+    <div class="max-w-6xl mx-auto flex items-center justify-between p-4">
+      <!-- Logo -->
+      <div class="flex items-center gap-2 font-bold text-xl">
+        <div class="bg-black text-white px-2 py-1">TNN Code</div>
+        <span class="text-sm text-gray-500">Mã nguồn & Dịch vụ</span>
+      </div>
+
+      <!-- Menu Button -->
+      <button id="menu-btn" class="md:hidden text-2xl">☰</button>
+
+      <!-- Desktop Menu -->
+      <nav class="hidden md:flex gap-6 text-gray-700">
+        <a href="#" class="hover:text-black">Trang chủ</a>
+        <a href="#" class="hover:text-black">Giải pháp</a>
+        <a href="https://www.facebook.com/share/1JjYr9NsXv/" class="hover:text-black">Liên hệ</a>
+      </nav>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden bg-gray-100 px-4 py-3">
+
+  <!-- Nav -->
+  <nav class="p-3">
+    <ul class="space-y-3 text-gray-700">
+      <li onclick="location.href='index.html'" class="flex items-center cursor-pointer"><span class="mr-2">🏠</span> Trang chủ</li>
+      <li class="flex items-center cursor-pointer"><span class="mr-2">🛍️</span> Tất cả sản phẩm</li>
+      <li onclick="alert('Admin nhận tất cả các Dịch vụ về công nghệ thông tin bạn như cầu thuê thì liên hệ mình ngay nhé (Cảm ơn)')" class="flex items-center cursor-pointer"><span class="mr-2">🏷️</span> Dịch Vụ</li>
+      <li onclick="location.href='index.html'" class="flex items-center cursor-pointer"><span class="mr-2">🏷️</span> Mã Nguồn</li>
+      <li onclick="location.href='https://www.facebook.com/share/1G2vavRg3N/'" class="flex items-center cursor-pointer"><span class="mr-2">✉️</span> Liên hệ</li>
+    </ul>
+  </nav>
+
+
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="text-center py-12 px-4">
+    <p class="text-sm uppercase mb-2">🌟 Trusted by 100+ Businesses</p>
+    <h1 class="text-3xl font-bold mb-2">TNN Code Enterprise</h1>
+    <p class="text-lg mb-4">Nền tảng mã nguồn & dịch vụ số 1 Việt Nam</p>
+    <p class="text-gray-600 max-w-2xl mx-auto mb-6">
+      Chuyên cung cấp mã nguồn chất lượng cao và dịch vụ phát triển ứng dụng chuyên nghiệp, 
+      giúp doanh nghiệp tăng tốc quá trình chuyển đổi số với chi phí tối ưu.
+    </p>
+    <div class="flex justify-center gap-4">
+      <button class="bg-black text-white px-4 py-2 rounded" onclick="alert('Inbox cho admin để được support hiệu quả !')" >Support Code</button>
+      <button onclick="location.href='https://www.facebook.com/share/1G2vavRg3N/'" class="border border-black px-4 py-2 rounded">Liên hệ tư vấn</button>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section class="grid grid-cols-2 md:grid-cols-4 text-center gap-6 max-w-4xl mx-auto py-8">
+    <div><p class="font-bold text-2xl">500+</p><p>Dự án hoàn thành</p></div>
+    <div><p class="font-bold text-2xl">100+</p><p>Khách hàng tin tưởng</p></div>
+    <div><p class="font-bold text-2xl">24/7</p><p>Hỗ trợ kỹ thuật</p></div>
+    <div><p class="font-bold text-2xl">99%</p><p>Độ hài lòng</p></div>
+  </section>
+
+  <!-- Services -->
+  <section class="max-w-4xl mx-auto px-4 py-8">
+    <h2 class="text-xl font-bold text-center mb-6">Giải Pháp Công Nghệ</h2>
+
+    <!-- Dịch vụ -->
+    <div class="bg-gray-50 p-4 rounded shadow mb-6">
+      <h3 class="font-bold mb-3">Dịch Vụ</h3>
+      <div class="space-y-3">
+        <div class="flex justify-between items-center border p-2 rounded">
+          <span>Đang cập nhật</span>
+          <button class="bg-black text-white px-3 py-1 rounded">Xem</button>
+        </div>
+        <div class="flex justify-between items-center border p-2 rounded">
+          <span>Đang cập nhật</span>
+          <button class="bg-black text-white px-3 py-1 rounded">Xem</button>
+        </div>
+        <div class="flex justify-between items-center border p-2 rounded">
+          <span>Đang cập nhật</span>
+          <button class="bg-black text-white px-3 py-1 rounded">Xem</button>
+        </div>
+        <div class="flex justify-between items-center border p-2 rounded">
+          <span>Đang cập nhật</span>
+          <button class="bg-black text-white px-3 py-1 rounded">Xem</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mã nguồn -->
+    <div class="bg-gray-50 p-4 rounded shadow">
+      <h3 class="font-bold mb-3">Mã Nguồn</h3>
+      <div class="space-y-3">
+        <div class="flex justify-between items-center border p-2 rounded">
+          <span>Đang cập nhật</span>
+          <button class="bg-black text-white px-3 py-1 rounded">Xem</button>
+        </div>
+        <div class="flex justify-between items-center border p-2 rounded">
+          <span>Đang cập nhật</span>
+          <button class="bg-black text-white px-3 py-1 rounded">Xem</button>
+        </div>
+        <div class="flex justify-between items-center border p-2 rounded">
+          <span>Đang cập nhật</span>
+          <button class="bg-black text-white px-3 py-1 rounded">Xem</button>
+        </div>
+        <div class="flex justify-between items-center border p-2 rounded">
+          <span>Đang cập nhật</span>
+          <button class="bg-black text-white px-3 py-1 rounded">Xem</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JS jQuery -->
+  <script>
+    $(document).ready(function(){
+      $("#menu-btn").click(function(){
+        let menu = $("#mobile-menu");
+        if(menu.hasClass("menu-active")){
+          menu.removeClass("menu-active fade-in").addClass("fade-out");
+          setTimeout(()=> menu.hide().removeClass("fade-out"), 400);
+        } else {
+          menu.show().addClass("menu-active fade-in");
+        }
+      });
+    });
+  </script>
+
+
+  <!-- phần sản phẩm tab -->
+  <!-- Section Featured -->
+  <section class="max-w-6xl mx-auto px-4 py-10">
+    <div class="text-center mb-8">
+      <span class="px-3 py-1 text-sm border rounded-full bg-black text-white">
+        ⭐ Featured Products
+      </span>
+      <h2 class="text-2xl font-bold mt-3">Sản Phẩm Nổi Bật</h2>
+      <p class="text-gray-600 mt-2">
+        Khám phá những sản phẩm được đánh giá cao nhất và được tin dùng bởi doanh nghiệp
+        với chất lượng cao và giá cả cạnh tranh
+      </p>
+    </div>
+
+    <!-- Grid sản phẩm -->
+    <div class="grid md:grid-cols-3 gap-6" id="tabGrid">
+      <!-- Card sản phẩm -->
+      <!-- Thêm sản phẩm khác giống vậy -->
+    </div>
+
+    <!-- Xem thêm -->
+    <!--div class="text-center mt-8">
+      <button class="px-4 py-2 bg-black text-white rounded hover:bg-gray-800">Xem thêm »</button>
+    </div-->
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-black text-gray-300 py-8 mt-10">
+    <div class="max-w-6xl mx-auto grid md:grid-cols-4 gap-6 px-4">
+      <div>
+        <h4 class="font-bold text-white mb-2">TNN Code</h4>
+        <p class="text-sm">Nền tảng bán mã nguồn và dịch vụ chất lượng cao, uy tín và chuyên nghiệp.</p>
+      </div>
+      <div>
+        <h4 class="font-bold text-white mb-2">Liên kết</h4>
+        <ul class="space-y-1 text-sm">
+          <li><a href="index.html" class="hover:underline">Trang chủ</a></li>
+          <li><a href="index.html" class="hover:underline">Sản phẩm</a></li>
+          <li><a href="https://www.facebook.com/share/1JjYr9NsXv/" class="hover:underline">Liên hệ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-bold text-white mb-2" onclick="location.href='https://www.facebook.com/share/1JjYr9NsXv/'">Liên hệ</h4>
+        <p class="text-sm">ngthaonhixinhgai@gmail.com</p>
+        <p class="text-sm">+84 326 *** 3651</p>
+      </div>
+    </div>
+    <div class="text-center text-xs text-gray-500 mt-6">
+      © 2024 TNN Code. Tất cả quyền được bảo lưu.
+    </div>
+  </footer>
+
+</body>
+
+    <!-- link to code js -->
+    <script src="index.js"></script>
+</html>
